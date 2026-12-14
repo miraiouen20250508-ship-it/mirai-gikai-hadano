@@ -1,0 +1,293 @@
+@import "tailwindcss";
+
+/*
+ * みらい議会＠秦野市 テーマ
+ * フォークガイドラインにより本家の primary カラー（#2aa693 等）は使わず、
+ * 丹沢の深い青緑と、水無川の清流の青を基調に、夕日の琥珀色をアクセントにする。
+ * 文字色・背景色は十分なコントラスト（本文 12:1 以上）を確保し、
+ * 状態表示は色だけに頼らず記号・文字でも示す。
+ */
+:root {
+  --primary: #1e5a6e;
+  --primary-accent: #093845;
+  --accent: #a34d12;
+  --gradient-start: #7fb3c8;
+  --gradient-end: #e6f0f3;
+  --text: #1a1a1a;
+  --text-muted: #3f4750;
+  --surface: #ffffff;
+  --surface-muted: #edf3f5;
+  --border: #8a97a5;
+}
+
+body {
+  color: var(--text);
+  background: var(--surface);
+  line-height: 1.8;
+  margin: 0;
+}
+
+.wrap {
+  max-width: 64rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+.main {
+  padding-block: 1.5rem 3rem;
+}
+
+a {
+  color: var(--primary-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+a:hover {
+  color: var(--accent);
+}
+
+/* キーボード操作時のフォーカスを明確に示す */
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--primary-accent);
+  color: #ffffff;
+  padding: 0.5rem 1rem;
+  z-index: 10;
+}
+.skip-link:focus {
+  left: 0;
+  color: #ffffff;
+}
+
+.site-header {
+  border-bottom: 3px solid var(--primary);
+  background: linear-gradient(90deg, var(--gradient-end), var(--surface));
+}
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding-block: 0.75rem;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--primary-accent);
+  text-decoration: none;
+}
+.nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  margin-bottom: 0.25rem;
+}
+.hero-lead {
+  font-size: 1.125rem;
+}
+.disclaimer {
+  font-weight: 700;
+  border-left: 4px solid var(--accent);
+  padding-left: 0.75rem;
+}
+.hero-figure {
+  margin: 1rem 0;
+}
+.hero-figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
+.hero-figure figcaption {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-top: 0.25rem;
+}
+
+.tab-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-block: 1rem;
+}
+.tab {
+  font: inherit;
+  cursor: pointer;
+  background: var(--surface);
+  color: var(--primary-accent);
+  border: 2px solid var(--primary);
+  border-radius: 999px;
+  padding: 0.4rem 1rem;
+}
+.tab-active {
+  background: var(--primary);
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.tab-panel {
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  padding: 1rem 1.25rem;
+}
+.session-notes,
+.section-note {
+  color: var(--text-muted);
+}
+
+.bill-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.bill-row {
+  border-bottom: 1px solid var(--border);
+  padding-block: 0.6rem;
+}
+.bill-link {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  align-items: baseline;
+  text-decoration: none;
+}
+.bill-link:hover .bill-title {
+  text-decoration: underline;
+}
+.bill-number {
+  font-weight: 700;
+  white-space: nowrap;
+}
+.bill-title {
+  flex: 1 1 16rem;
+}
+.bill-result {
+  font-weight: 700;
+  white-space: nowrap;
+}
+.bill-summary {
+  margin: 0.25rem 0 0;
+  color: var(--text-muted);
+}
+
+.question-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+  gap: 1rem;
+}
+.question-card {
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--primary);
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  background: var(--surface);
+}
+.question-card h4 {
+  margin: 0 0 0.25rem;
+  font-size: 1.05rem;
+}
+.question-faction {
+  font-weight: 400;
+  color: var(--text-muted);
+}
+.question-kind {
+  display: inline-block;
+  margin-left: 0.5rem;
+  font-size: 0.85rem;
+  border: 1px solid var(--primary);
+  border-radius: 999px;
+  padding: 0 0.6rem;
+  color: var(--primary-accent);
+}
+.question-topic {
+  font-weight: 700;
+}
+.source-link {
+  font-size: 0.9rem;
+}
+
+.member-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+  gap: 0.75rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.member-card {
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  padding: 0.6rem 0.9rem;
+  display: flex;
+  flex-direction: column;
+}
+.member-name {
+  font-weight: 700;
+}
+.member-role {
+  color: var(--accent);
+  font-weight: 700;
+}
+.member-faction,
+.member-note {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.bill-meta {
+  background: var(--surface-muted);
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+}
+.bill-meta dt {
+  font-weight: 700;
+}
+.bill-meta dd {
+  margin: 0;
+}
+.bill-session {
+  color: var(--text-muted);
+  margin-bottom: 0;
+}
+
+.site-footer {
+  border-top: 3px solid var(--primary);
+  background: var(--surface-muted);
+  padding-block: 1.5rem 2rem;
+  margin-top: 2rem;
+}
+.footer-name {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  list-style: none;
+  margin: 1rem 0;
+  padding: 0;
+}
+.footer-dates {
+  font-weight: 700;
+}

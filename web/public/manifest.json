@@ -1,0 +1,12 @@
+{
+  "name": "みらい議会＠秦野市",
+  "short_name": "みらい議会＠秦野市",
+  "description": "秦野市議会の議案・審議結果・一般質問を公式資料をもとにまとめた非公式サイト",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1d4e89",
+  "icons": [
+    { "src": "/img/logo.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
