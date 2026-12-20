@@ -43,7 +43,7 @@ export function SiteFooter() {
           </ul>
         </nav>
         <p className="footer-dates">
-          最終更新日：<time dateTime="2026-12-14">{LAST_UPDATED}</time>
+          最終更新日：<time dateTime="2026-12-20">{LAST_UPDATED}</time>
           ／次回更新予定日：<time dateTime="2026-12-21">{NEXT_UPDATE}</time>
           （毎週公式サイトを確認し、資料がそろった場合に更新します）
         </p>
