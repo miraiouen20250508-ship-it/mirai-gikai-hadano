@@ -1,6 +1,6 @@
 {
   "fiscalYearLabel": "令和8年",
-  "yearOverview": "秦野市議会は通年会期制で、3月・6月・9月・12月の定例月会議が基本です。令和8年は定例月会議4回と7月臨時会議1回の計5会期で、12月定例月会議（11月26日〜12月15日予定）は開催中です。令和9年3月第1回定例月会議は開催予定としてのみ触れています。\n3月は過去最大の令和8年度一般会計予算671億4,000万円（+4.79％）をめぐり、秦野駅北口多世代交流施設用地確保費の削除を求める記録上初めての修正動議が否決され原案が可決されました。乳児等通園支援条例3件の制定、国保税引上げも可決されています。6月ははだのスポーツビレッジ条例制定・指定管理者指定と物価高騰対策補正予算（修正動議否決）、7月臨時会議は財産交換・和解・特別市法制化反対意見書、9月は令和7年度決算6会計がすべて認定され、政治倫理違反を認定された議員への辞職勧告決議が可決されました。12月は水道料金・下水道使用料引上げ条例などが最終日の採決を待っています。\n上程は議案・報告・諮問・陳情など計133件で、否決は修正動議2件のみ、市長提出議案の否決や決算の不認定は確認できていません。代表質問は3月に6人、一般質問は定例月会議4回で延べ66人です。議員ごとの賛否ははだの議会だよりに公式公表されているため、確認できた範囲で賛否数を載せています。公式にない賛否や問答は推測で書いていません。答弁要旨は議会だよりPDFの抽出で対応を正確に確認できなかったため、通告項目のみを掲載しています。",
+  "yearOverview": "秦野市議会は通年会期制で、3月・6月・9月・12月の定例月会議が基本です。令和8年は定例月会議4回と7月臨時会議1回の計5会期で、12月定例月会議は11月26日から12月15日まで開催されました。令和9年3月第1回定例月会議は開催予定としてのみ触れています。\n3月は過去最大の令和8年度一般会計予算671億4,000万円（+4.79％）をめぐり、秦野駅北口多世代交流施設用地確保費の削除を求める記録上初めての修正動議が否決され原案が可決されました。乳児等通園支援条例3件の制定、国保税引上げも可決されています。6月ははだのスポーツビレッジ条例制定・指定管理者指定と物価高騰対策補正予算（修正動議否決）、7月臨時会議は財産交換・和解・特別市法制化反対意見書、9月は令和7年度決算6会計がすべて認定され、政治倫理違反を認定された議員への辞職勧告決議が可決されました。12月は水道料金・下水道使用料引上げ条例、職員給与・定数・市税等の条例改正、補正予算などが原案可決され、曽屋5700番の土砂災害に関する陳情は総務常任委員会付託（継続審査）となりました。\n上程は議案・報告・諮問・陳情など計133件で、否決は修正動議2件のみ、市長提出議案の否決や決算の不認定は確認できていません。代表質問は3月に6人、一般質問は定例月会議4回で延べ66人です。議員ごとの賛否ははだの議会だよりに公式公表されているため、確認できた範囲で賛否数を載せています。公式にない賛否や問答は推測で書いていません。答弁要旨は議会だよりPDFの抽出で対応を正確に確認できなかったため、通告項目のみを掲載しています。",
   "sessions": [
     {
       "id": "2026-03-regular1",
@@ -224,138 +224,154 @@
           "number": "議案第20号",
           "title": "指定管理者の指定について",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detailStatus": "ready",
           "vote": "賛成21・反対1",
           "summary": "秦野市名水はだの富士見の湯の指定管理者に日本メックス株式会社を指定（令和8年10月1日〜令和13年3月31日）。",
-          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html"
+          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html",
+          "detail": "秦野市名水はだの富士見の湯の指定管理期間（第3期）が令和8年9月30日に満了することに伴い、次期指定管理者を指定する議案です。公募への応募は1者で、選定評価委員会の審査は105点満点中87.5点（最低基準60点）とされ、日本メックス株式会社を令和8年10月1日から令和13年3月31日までの4年6か月間、指定管理者に指定する内容でした。\n3月16日の環境都市常任委員会では、応募1者であることの競争性、これまでの収支の推移と黒字化への課題、弘法山や弘法の里湯との連携、休憩室の容量、選定評価のうち個人情報保護の配点などについて質疑が行われました。執行部は、公募の周知と問合せが2者あったこと、最低基準による客観的な審査を行ったこと、収支改善や第三者評価の結果、回遊促進やOMOTANコインの割引などの取組を答弁しました。委員会の採決は賛成全員でした。\n3月26日の本会議では委員長報告を経て採決され、原案可決となりました。はだの議会だより第260号の議決結果一覧では賛成21・反対1とされています（会議録の採決記載に人数はありません）。本会議討論の詳細は会議録で確認できませんでした。"
         },
         {
           "id": "2026-03-regular1-22",
           "number": "議案第21号",
           "title": "令和7年度秦野市一般会計補正予算（第7号）を定めることについて",
           "result": "原案可決（賛成全員）",
-          "detailStatus": "pending",
+          "detailStatus": "ready",
           "summary": "補正見込額947万2千円、債務負担行為（ゼロ市債）追加1億8,251万2千円。3月5日本会議で即決。",
-          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html"
+          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html",
+          "detail": "令和7年度一般会計補正予算（第7号）で、歳入歳出に947万2千円を追加する内容です。追加分は指定管理施設の光熱費支援に充てるもので、内訳として142万1千円、590万4千円、214万7千円が説明されました。あわせて、ゼロ市債として6事業・1億8,251万2千円の債務負担行為が追加されました。\n本議案は委員会付託を省略し、3月5日の本会議で審議されて即決されました。本会議での質疑・討論の詳細は会議録で確認できませんでした。\n採決は原案可決となり、はだの議会だより第260号では賛成全員の議案として掲載されています。"
         },
         {
           "id": "2026-03-regular1-23",
           "number": "議案第22号",
           "title": "令和7年度秦野市一般会計補正予算（第8号）を定めることについて",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detailStatus": "ready",
           "vote": "賛成20・反対2",
-          "summary": "補正見込額10億204万7千円。反対2人。",
-          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html"
+          "summary": "補正見込額10億2,004万7千円。反対2人。",
+          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html",
+          "detail": "令和7年度一般会計補正予算（第8号）で、歳入歳出に10億2,004万7千円を追加する内容です。主な内容として、職員給与費7,502万6千円、基金への積立、国県支出金の返納1億5,063万円、施設型給付費3億5,070万3千円のほか、繰越明許費・債務負担行為・地方債の変更などが説明されました。\n予算決算常任委員会へ付託され、3月12日の総務分科会、13日の文教福祉分科会、16日の環境都市分科会で所管部分が審査されました。分科会での質疑・答弁の個別の要点は、委員長報告では主な事項がタブレット掲載とされており、会議録本文では確認できませんでした。\n3月26日の本会議で採決され原案可決となりました。はだの議会だより第260号では賛成20・反対2とされています（会議録の採決記載に人数はありません）。"
         },
         {
           "id": "2026-03-regular1-24",
           "number": "議案第23号",
           "title": "令和7年度秦野市水道事業会計補正予算（第2号）を定めることについて",
           "result": "原案可決（賛成全員）",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html"
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html",
+          "detail": "令和7年度水道事業会計補正予算（第2号）で、ゼロ市債として8事業・3億4,999万円の債務負担行為を追加する内容です。\n本議案は委員会付託を省略し、3月5日の本会議で審議されました。本会議での質疑・討論の詳細は会議録で確認できませんでした。\n採決は原案可決となり、はだの議会だより第260号では賛成全員の議案として掲載されています。"
         },
         {
           "id": "2026-03-regular1-25",
           "number": "議案第24号",
           "title": "令和7年度秦野市水道事業会計補正予算（第3号）を定めることについて",
           "result": "原案可決（賛成全員）",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html"
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html",
+          "detail": "令和7年度水道事業会計補正予算（第3号）で、基金利息が当初の見込みを上回ったことに伴い、収益的収入と資本的支出にそれぞれ187万円を追加する内容です。補正後の予算規模は43億8,147万3千円と説明されました。\n予算決算常任委員会へ付託され、3月16日の環境都市分科会で審査されました。分科会の質疑は主に一般会計補正予算（第8号）の所管部分に関するもので、本議案単独の質疑は会議録で確認できませんでした。\n3月26日の本会議で採決され原案可決となり、はだの議会だより第260号では賛成全員の議案として掲載されています。"
         },
         {
           "id": "2026-03-regular1-26",
           "number": "議案第25号",
           "title": "令和7年度秦野市公共下水道事業会計補正予算（第3号）を定めることについて",
           "result": "原案可決（賛成全員）",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html"
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html",
+          "detail": "令和7年度公共下水道事業会計補正予算（第3号）で、ゼロ市債として4事業・2,550万円の債務負担行為を追加する内容です。\n本議案は委員会付託を省略し、3月5日の本会議で審議されました。本会議での質疑・討論の詳細は会議録で確認できませんでした。\n採決は原案可決となり、はだの議会だより第260号では賛成全員の議案として掲載されています。"
         },
         {
           "id": "2026-03-regular1-27",
           "number": "議案第26号",
           "title": "令和7年度秦野市公共下水道事業会計補正予算（第4号）を定めることについて",
           "result": "原案可決（賛成全員）",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html"
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html",
+          "detail": "令和7年度公共下水道事業会計補正予算（第4号）で、国の補正予算を活用し、資本的支出に4,800万円を追加する内容です。補正後の予算規模の末尾の数値は会議録本文では確認できませんでした。\n予算決算常任委員会へ付託され、3月16日の環境都市分科会で審査されました。本議案単独の質疑・答弁の要点は会議録で確認できませんでした。\n3月26日の本会議で採決され原案可決となり、はだの議会だより第260号では賛成全員の議案として掲載されています。"
         },
         {
           "id": "2026-03-regular1-28",
           "number": "議案第27号",
           "title": "令和7年度秦野市国民健康保険事業特別会計補正予算（第2号）を定めることについて",
           "result": "原案可決（賛成全員）",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html"
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html",
+          "detail": "令和7年度国民健康保険事業特別会計補正予算（第2号）で、保険基盤安定負担金の増に伴う一般会計繰入金の増額などを行うとともに、基金利子85万2千円を積み立てる内容です。補正後の予算規模は167億4,022万4千円と説明されました。\n予算決算常任委員会へ付託され、3月13日の文教福祉分科会で審査されました。質疑・答弁の個別の要点は会議録で確認できませんでした。\n3月26日の本会議で採決され原案可決となり、はだの議会だより第260号では賛成全員の議案として掲載されています。"
         },
         {
           "id": "2026-03-regular1-29",
           "number": "報告第1号",
           "title": "専決処分の報告について",
           "result": "報告",
-          "detailStatus": "pending",
+          "detailStatus": "ready",
           "summary": "交通事故に係る損害賠償179,900円（過失割合100％、専決処分日令和8年1月30日）。",
-          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html"
+          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html",
+          "detail": "南矢名地内で、生活環境課の公用車が発進する際に相手方の左足にかかり負傷させた交通事故について、損害賠償に係る専決処分を行ったことを報告するものです。賠償額、過失割合、専決処分日は、会議録の提案説明本文では確認できませんでした。\n3月5日の本会議で報告され、質疑が行われました。質疑・答弁の要点は会議録で確認できませんでした。\n報告案件のため、討論・採決の対象ではありません。"
         },
         {
           "id": "2026-03-regular1-30",
           "number": "報告第2号",
           "title": "専決処分の報告について",
           "result": "報告",
-          "detailStatus": "pending",
+          "detailStatus": "ready",
           "summary": "地方自治法改正に伴う水道・公共下水道事業設置等条例の一部改正の専決処分（1月30日）。",
-          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html"
+          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html",
+          "detail": "地方自治法の一部改正により引用条項が移動したことに伴い、水道事業と公共下水道事業の設置等に関する条例を一部改正する専決処分を行ったことを報告するものです。専決処分日は令和8年1月30日、改正条例の施行日は令和8年9月24日と説明されました。\n3月5日の本会議で報告され、質疑はありませんでした。\n報告案件のため、討論・採決の対象ではありません。"
         },
         {
           "id": "2026-03-regular1-31",
           "number": "報告第3号",
           "title": "専決処分の報告について",
           "result": "報告",
-          "detailStatus": "pending",
+          "detailStatus": "ready",
           "summary": "衆議院解散に伴う令和8年2月8日執行衆議院議員総選挙・最高裁判所裁判官国民審査経費の一般会計補正予算（第6号）専決処分（1月19日、7,044万2千円）。",
-          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html"
+          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html",
+          "detail": "衆議院の解散に伴う衆議院議員総選挙と最高裁判所裁判官国民審査の執行経費について、令和7年度一般会計補正予算（第6号）を専決処分したことを報告するものです。補正額、専決処分日、選挙の執行日は、会議録の提案説明本文では確認できませんでした。\n3月5日の本会議で報告され、質疑が行われました。質疑・答弁の要点は会議録で確認できませんでした。\n報告案件のため、討論・採決の対象ではありません。"
         },
         {
           "id": "2026-03-regular1-32",
           "number": "議案第28号",
           "title": "秦野市公平委員会の委員の選任について",
           "result": "同意（賛成全員）",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html"
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html",
+          "detail": "秦野市公平委員会の委員を選任することについて、議会の同意を求める議案です。任期は令和8年4月1日から4年間と説明されました。被選任者の経歴説明の要点は会議録で確認できませんでした。\n3月26日の本会議で審議され、質疑・討論はありませんでした。\n採決は同意となり、はだの議会だより第260号では賛成全員とされています。"
         },
         {
           "id": "2026-03-regular1-33",
           "number": "議案第29号",
           "title": "秦野市教育委員会の委員の選任について",
           "result": "同意（賛成全員）",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html"
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html",
+          "detail": "秦野市教育委員会の委員を選任することについて、議会の同意を求める議案です。任期は令和8年4月1日から4年間と説明されました。被選任者の経歴説明の要点は会議録で確認できませんでした。\n3月26日の本会議で審議され、質疑・討論はありませんでした。\n採決は同意となり、はだの議会だより第260号では賛成全員とされています。"
         },
         {
           "id": "2026-03-regular1-34",
           "number": "議提議案第1号",
           "title": "秦野市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正することについて",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detailStatus": "ready",
           "vote": "賛成21・反対1",
-          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html"
+          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html",
+          "detail": "秦野市議会議員の議員報酬、費用弁償及び期末手当に関する条例を一部改正する、議員提出の議案です。報酬額や期末手当の率、施行日、提案理由の詳細は、会議録本文では確認できませんでした。\n3月26日の本会議で審議されました。質疑・討論の要点は会議録で確認できませんでした。\n採決は原案可決となり、はだの議会だより第260号では賛成21・反対1とされています（会議録の採決記載に人数はありません）。"
         },
         {
           "id": "2026-03-regular1-35",
           "number": "委員会提出議案第1号",
           "title": "秦野市議会傍聴規則の一部を改正することについて",
           "result": "原案可決（賛成全員）",
-          "detailStatus": "pending",
-          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html"
+          "detailStatus": "ready",
+          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/12733.html",
+          "detail": "秦野市議会傍聴規則を一部改正する委員会提出の議案です。はだの議会だより第260号では「議会運営委員会提出議案第1号」と表記されています。具体的な改正内容、提案理由、施行日は、会議録本文では確認できませんでした。\n3月26日の本会議で審議されました。\n採決は原案可決となり、はだの議会だより第260号では賛成全員の議案として掲載されています。"
         },
         {
           "id": "2026-03-regular1-36",
           "number": "令8陳情第1号",
           "title": "新宿区において顕在化した事例を受けて政党機関紙の庁舎内勧誘行為に関する早期の実態把握と再発防止を求める陳情書",
           "result": "全議員へ配付",
-          "detailStatus": "pending",
+          "detailStatus": "ready",
           "summary": "令和8年2月12日受理。本会議の議題とせず全議員へ配付する扱いとなった。",
-          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/seigan-chinjo/2/12844.html"
+          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/seigan-chinjo/2/12844.html",
+          "detail": "新宿区において顕在化した事例を受け、政党機関紙の庁舎内勧誘行為について、秦野市でも早期に実態を把握し、再発防止を求める陳情です。令和8年2月12日に受理されたことが、2月26日の本会議の議長報告で確認できます。\n取扱いは、本会議の議題とせず全議員へ配付することとなりました。議会運営委員会等での取扱い決定の経緯の詳細は、会議録と公式の陳情ページでは確認できませんでした。\n委員会への付託・審査・採決は行われていません。"
         }
       ],
       "questions": [
@@ -522,38 +538,42 @@
           "number": "議案第30号",
           "title": "はだのスポーツビレッジ条例を制定することについて",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detailStatus": "ready",
           "vote": "賛成21・反対1",
           "summary": "渋沢丘陵一帯の活性化・にぎわい創出のスポーツ拠点として、はだのスポーツビレッジを設置し管理等を定める条例を制定（令和8年8月1日施行）。反対1人。",
-          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/13553.html"
+          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/13553.html",
+          "detail": "はだのスポーツビレッジを設置し、その管理等について定める条例を制定する議案で、施行日は令和8年8月1日です。6月10日の総務常任委員会の説明では、旧スポーツ広場とはだの丹沢クライミングパークの2施設を一体的に管理し、スポーツ振興・健康増進・交流促進を目的とすること、開館時間・休館日・利用料金・指定管理者による管理・利用料金制などを規定し、関連条例を整理することが示されました。開館時間・休館日の具体的な時刻や曜日、利用料金の額は会議録本文では確認できませんでした。\n総務常任委員会で審査されましたが、質疑・答弁の要点と委員会採決の結果（賛成全員か賛成多数か）は会議録で確認できませんでした。\n6月23日の本会議で委員長報告を経て採決され原案可決となりました。はだの議会だより第261号では賛成21・反対1とされています（会議録の採決記載に人数はありません）。本会議討論の詳細は会議録で確認できませんでした。"
         },
         {
           "id": "2026-06-regular2-2",
           "number": "議案第31号",
           "title": "秦野市地域型保育事業の設備及び運営の基準を定める条例等の一部を改正することについて",
           "result": "原案可決（賛成全員）",
-          "detailStatus": "pending",
+          "detailStatus": "ready",
           "summary": "国の基準改正に伴い「みなし保育士」に理学療法士等を追加し、保育士等の数に関する経過措置を令和10年3月31日までとする改正。",
-          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/13553.html"
+          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/13553.html",
+          "detail": "国の省令改正に伴い、秦野市地域型保育事業の設備及び運営の基準を定める条例等を一部改正する議案です。「みなし保育士」の対象に理学療法士等を追加し、保育士等の数に関する経過措置の期間を令和10年3月31日までとする内容で、施行日は公布の日とされました。追加される職種の全名称と、改正対象となる複数条例の全名称は、議案資料を参照する形で説明されており会議録本文では確認できませんでした。\n6月11日の文教福祉常任委員会で審査されました。質疑・答弁の要点と委員会採決の結果は会議録で確認できませんでした。\n6月23日の本会議で採決され原案可決となり、はだの議会だより第261号では賛成全員の議案として掲載されています。"
         },
         {
           "id": "2026-06-regular2-3",
           "number": "議案第32号",
           "title": "工事請負契約の締結について",
           "result": "原案可決（賛成全員）",
-          "detailStatus": "pending",
+          "detailStatus": "ready",
           "summary": "保健福祉センター空調設備更新工事（令和8年度継続費設定）の請負契約締結。",
-          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/13553.html"
+          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/13553.html",
+          "detail": "保健福祉センター空調設備更新工事の工事請負契約を締結する議案です。令和8年5月14日に仮契約が結ばれ、工期は令和11年1月22日までと説明されました。契約金額、契約の相手方、工事内容の詳細、継続費の年度割は、会議録の提案説明では確認できませんでした。\n6月10日の総務常任委員会で審査されました。質疑・答弁の要点と委員会採決の結果は会議録で確認できませんでした。\n6月23日の本会議で採決され原案可決となり、はだの議会だより第261号では賛成全員の議案として掲載されています。"
         },
         {
           "id": "2026-06-regular2-4",
           "number": "議案第33号",
           "title": "工事請負契約の変更について",
           "result": "原案可決",
-          "detailStatus": "pending",
+          "detailStatus": "ready",
           "vote": "賛成21・反対1",
           "summary": "矢坪沢水路整備工事（第3工区）で道路を横断する水路構造物の布設工追加に伴い請負契約金額を増額変更。",
-          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/13553.html"
+          "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/13553.html",
+          "detail": "矢坪沢水路整備工事（第3工区）の工事請負契約を変更する議案です。用地取得により、道路を横断する暗渠の布設工を追加するため契約金額を増額する変更で、令和8年5月20日に仮契約が結ばれたと説明されました。当初の契約金額、変更後の金額と増減額、契約の相手方、工期変更の有無は、会議録本文では確認できませんでした。\n6月12日の環境都市常任委員会で審査されました。質疑・答弁の要点と委員会採決の結果は会議録で確認できませんでした。\n6月23日の本会議で採決され原案可決となりました。はだの議会だより第261号では賛成21・反対1とされています（会議録の採決記載に人数はありません）。"
         },
         {
           "id": "2026-06-regular2-5",
@@ -1335,15 +1355,15 @@
       "type": "定例会",
       "startDate": "2026-11-26",
       "endDate": "2026-12-15",
-      "status": "ongoing",
-      "overview": "2026年12月14日時点で会期中（11月26日開議、12月15日散会予定）。水道料金・下水道使用料の引上げ条例、職員給与・定数・市税等の条例改正、補正予算7件などが委員会審査を終え最終日採決を待つ。11月30日に一般会計補正予算（第4号）と議員報酬条例改正が即決で原案可決、私学助成拡充の陳情2件が採択された。会議録全文は令和9年2月下旬から閲覧可能と公式に案内。",
-      "notes": "最終日12月15日の採決結果は未公表のため、即決分以外は審議中として収録。散会後に公式概要・結果ページで再確認が必要。 会期中（12月15日散会予定）のため、即決分以外は審議中として掲載し、散会後の再確認が必要です。一般質問18人は通告一覧表の掲載人数で、答弁要旨は議会だより未発行・会議録は令和9年2月下旬から閲覧可能と公式案内のため通告項目のみを掲載しています。",
+      "status": "held",
+      "overview": "11月26日から12月15日までの20日間開催されました。11月30日に一般会計補正予算（第4号）と議員報酬条例改正が即決で原案可決され、私学助成拡充の陳情2件が採択されました。最終日12月15日には水道料金・下水道使用料の引上げ条例、職員給与・定数・市税等の条例改正、補正予算6件など議案21件と議提議案3件が原案可決され、人権擁護委員候補者の推薦に関する諮問2件は適当である旨答申されました。曽屋5700番における土砂災害（擁壁倒壊）に関する陳情は総務常任委員会付託（継続審査）です。一般質問は12月8日・9日・10日に18人が行いました。会議録全文は令和9年2月下旬から閲覧可能と公式に案内されています。",
+      "notes": "審議結果は公式「令和8年12月第4回定例月会議の概要・結果」（2026年12月15日更新）で確認しました。同ページに賛否数は掲載されていないため、賛否数は載せていません。一般質問18人は通告一覧表の掲載人数で、答弁要旨は議会だより未発行・会議録は令和9年2月下旬から閲覧可能と公式案内のため通告項目のみを掲載しています。",
       "bills": [
         {
           "id": "2026-12-regular4-1",
           "number": "議案第55号",
           "title": "秦野市職員の定数に関する条例の一部を改正することについて",
-          "result": "審議中（委員会審査済み、12月15日本会議で採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
@@ -1351,7 +1371,7 @@
           "id": "2026-12-regular4-2",
           "number": "議案第56号",
           "title": "秦野市職員の給与に関する条例等の一部を改正することについて",
-          "result": "審議中（委員会審査済み、12月15日本会議で採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
@@ -1359,7 +1379,7 @@
           "id": "2026-12-regular4-3",
           "number": "議案第57号",
           "title": "秦野市特別職職員の給与等に関する条例の一部を改正することについて",
-          "result": "審議中（委員会審査済み、12月15日本会議で採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
@@ -1367,7 +1387,7 @@
           "id": "2026-12-regular4-4",
           "number": "議案第58号",
           "title": "秦野市市税条例の一部を改正することについて",
-          "result": "審議中（委員会審査済み、12月15日本会議で採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
@@ -1375,7 +1395,7 @@
           "id": "2026-12-regular4-5",
           "number": "議案第59号",
           "title": "秦野市地域型保育事業の設備及び運営の基準を定める条例及び秦野市乳児等通園支援事業の設備及び運営の基準を定める条例の一部を改正することについて",
-          "result": "審議中（委員会審査済み、12月15日本会議で採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
@@ -1383,7 +1403,7 @@
           "id": "2026-12-regular4-6",
           "number": "議案第60号",
           "title": "秦野市廃棄物の処理及び清掃に関する条例の一部を改正することについて",
-          "result": "審議中（委員会審査済み、12月15日本会議で採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
           "summary": "動物（愛玩動物）の死体処理経費増額に伴い処理手数料を引き上げる改正（議員ブログ）。",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
@@ -1392,7 +1412,7 @@
           "id": "2026-12-regular4-7",
           "number": "議案第61号",
           "title": "秦野市国民健康保険条例の一部を改正することについて",
-          "result": "審議中（委員会審査済み、12月15日本会議で採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
@@ -1400,7 +1420,7 @@
           "id": "2026-12-regular4-8",
           "number": "議案第62号",
           "title": "秦野市道自転車駐車施設の利用に関する条例の一部を改正することについて",
-          "result": "審議中（委員会審査済み、12月15日本会議で採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
@@ -1408,25 +1428,25 @@
           "id": "2026-12-regular4-9",
           "number": "議案第63号",
           "title": "秦野市水道事業給水条例の一部を改正することについて",
-          "result": "審議中（委員会審査済み、12月15日本会議で採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "水道事業の健全経営と施設更新財源確保のため、基本料金の使用水量区分を廃止し従量料金区分を変更して水道料金を引き上げる改正。環境都市常任委員会では賛成全員で可決すべきものとされた（議員ブログ）。引上げ率・施行日は今回未確認。",
+          "summary": "水道事業の健全経営と施設更新財源確保のため、基本料金の使用水量区分を廃止し従量料金区分を変更して水道料金を引き上げる改正。環境都市常任委員会では賛成全員で可決すべきものとされた（議員ブログ）。引上げ率・施行日は公式概要・結果ページでは確認できていません。",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
         {
           "id": "2026-12-regular4-10",
           "number": "議案第64号",
           "title": "秦野市公共下水道使用料徴収条例の一部を改正することについて",
-          "result": "審議中（委員会審査済み、12月15日本会議で採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "公共下水道事業の健全経営と施設更新財源確保のため、基本額の排水量区分を廃止し加算額区分を変更して下水道使用料を引き上げる改正。環境都市常任委員会では賛成全員で可決すべきものとされた（議員ブログ）。引上げ率・施行日は今回未確認。",
+          "summary": "公共下水道事業の健全経営と施設更新財源確保のため、基本額の排水量区分を廃止し加算額区分を変更して下水道使用料を引き上げる改正。環境都市常任委員会では賛成全員で可決すべきものとされた（議員ブログ）。引上げ率・施行日は公式概要・結果ページでは確認できていません。",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
         {
           "id": "2026-12-regular4-11",
           "number": "議案第65号",
           "title": "秦野市火災予防条例の一部を改正することについて",
-          "result": "審議中（委員会審査済み、12月15日本会議で採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
@@ -1434,7 +1454,7 @@
           "id": "2026-12-regular4-12",
           "number": "議案第66号",
           "title": "損害賠償の額を定めることについて",
-          "result": "審議中（委員会審査済み、12月15日本会議で採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
@@ -1442,7 +1462,7 @@
           "id": "2026-12-regular4-13",
           "number": "議案第67号",
           "title": "指定管理者の指定について",
-          "result": "審議中（委員会審査済み、12月15日本会議で採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
@@ -1450,7 +1470,7 @@
           "id": "2026-12-regular4-14",
           "number": "議案第68号",
           "title": "市道の認定について",
-          "result": "審議中（委員会審査済み、12月15日本会議で採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
@@ -1458,7 +1478,7 @@
           "id": "2026-12-regular4-15",
           "number": "議案第69号",
           "title": "市道の変更について",
-          "result": "審議中（委員会審査済み、12月15日本会議で採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
@@ -1475,16 +1495,16 @@
           "id": "2026-12-regular4-17",
           "number": "議案第71号",
           "title": "令和8年度秦野市一般会計補正予算（第5号）を定めることについて",
-          "result": "審議中（委員会審査済み、12月15日本会議で採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
-          "summary": "物価高騰対策等を含む補正予算とみられるが、金額・内容は今回の公式資料で未確認。",
+          "summary": "金額・内容は公式概要・結果ページでは確認できていません。",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
         {
           "id": "2026-12-regular4-18",
           "number": "議案第72号",
           "title": "令和8年度秦野市水道事業会計補正予算（第1号）を定めることについて",
-          "result": "審議中（委員会審査済み、12月15日本会議で採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
@@ -1492,7 +1512,7 @@
           "id": "2026-12-regular4-19",
           "number": "議案第73号",
           "title": "令和8年度秦野市公共下水道事業会計補正予算（第1号）を定めることについて",
-          "result": "審議中（委員会審査済み、12月15日本会議で採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
@@ -1500,7 +1520,7 @@
           "id": "2026-12-regular4-20",
           "number": "議案第74号",
           "title": "令和8年度秦野市国民健康保険事業特別会計補正予算（第2号）を定めることについて",
-          "result": "審議中（委員会審査済み、12月15日本会議で採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
@@ -1508,7 +1528,7 @@
           "id": "2026-12-regular4-21",
           "number": "議案第75号",
           "title": "令和8年度秦野市介護保険事業特別会計補正予算（第2号）を定めることについて",
-          "result": "審議中（委員会審査済み、12月15日本会議で採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
@@ -1516,7 +1536,7 @@
           "id": "2026-12-regular4-22",
           "number": "議案第76号",
           "title": "令和8年度秦野市後期高齢者医療事業特別会計補正予算（第2号）を定めることについて",
-          "result": "審議中（委員会審査済み、12月15日本会議で採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
@@ -1564,7 +1584,7 @@
           "id": "2026-12-regular4-28",
           "number": "諮問第3号",
           "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
-          "result": "審議中（12月15日提出・採決予定）",
+          "result": "適当である旨答申",
           "detailStatus": "pending",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
@@ -1572,7 +1592,7 @@
           "id": "2026-12-regular4-29",
           "number": "諮問第4号",
           "title": "人権擁護委員候補者の推薦につき意見を求めることについて",
-          "result": "審議中（12月15日提出・採決予定）",
+          "result": "適当である旨答申",
           "detailStatus": "pending",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
@@ -1590,7 +1610,7 @@
           "id": "2026-12-regular4-31",
           "number": "議提議案第6号",
           "title": "秦野市議会個人情報の保護に関する条例の一部を改正することについて",
-          "result": "審議中（12月15日提出・採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
@@ -1598,7 +1618,7 @@
           "id": "2026-12-regular4-32",
           "number": "議提議案第7号",
           "title": "国に私学助成の拡充を求める意見書の提出について",
-          "result": "審議中（12月15日提出・採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
@@ -1606,7 +1626,7 @@
           "id": "2026-12-regular4-33",
           "number": "議提議案第8号",
           "title": "神奈川県に私学助成の拡充を求める意見書の提出について",
-          "result": "審議中（12月15日提出・採決予定）",
+          "result": "原案可決",
           "detailStatus": "pending",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         },
@@ -1630,7 +1650,7 @@
           "id": "2026-12-regular4-36",
           "number": "令8陳情第13号",
           "title": "曽屋5700番における土砂災害（擁壁倒壊）に関する陳情書",
-          "result": "審議中（12月15日本会議で採決予定）",
+          "result": "総務常任委員会付託（継続審査）",
           "detailStatus": "pending",
           "sourceUrl": "https://www.city.hadano.kanagawa.jp/gikai/teireikai-rinjikai/2/16_1/14423.html"
         }
